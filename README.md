@@ -4,9 +4,9 @@ A native macOS launcher for **Call of Duty: Black Ops III** that makes Steam
 Workshop mods and custom zombies maps actually work on a Mac.
 
 **[Download the latest build](https://bo3.redxam.com/BO3Launcher.zip)** ·
-[Project page](https://maxawad.imake.lol/blackopsiii)
+[Project page](https://bo3.redxam.com)
 
-![BO3 Launcher](https://maxawad.imake.lol/bo3-launcher-hero.png)
+![BO3 Launcher](docs/hero.png)
 
 ## The problem
 
